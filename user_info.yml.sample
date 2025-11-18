@@ -1,0 +1,18 @@
+users:
+  minio:
+    id: f00def87b69fabc
+    key: f00d28f36962c24d511e3eb5346e2abc
+    url: https://usegalaxy.org.au
+  nectar:
+    id: 0000137f8f617abc
+    key: 00003449584074381ec8b30655e5babc
+    url: https://usegalaxy.org.au
+  pawsey_s3:
+    id: 11111ef44d819abc
+    key: 2222c4489b606e71b259d759eb724abc
+    url: https://usegalaxy.org.au
+  regular:
+    id: 33337bddc936fabc
+    key: 4444f756b62a2eea1ee5c758b74ecabc
+    seed: true
+    url: https://usegalaxy.org.au
